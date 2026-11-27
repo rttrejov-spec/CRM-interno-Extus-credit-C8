@@ -1,0 +1,43 @@
+:root {
+  --navy: #0b2942;
+  --teal: #0369a1;
+  --line: #c5ddea;
+  --muted: #405d72;
+  --sky: #eaf8ff;
+  --sky-field: #f0f9ff;
+  --sky-accent: #009fec;
+  color: var(--navy);
+  background: var(--sky);
+}
+
+body, main, .content { background: var(--sky); }
+aside, header, .card, .panel, dialog { background: #fff; color: var(--navy); }
+aside { border-inline-end: 1px solid var(--line); }
+.brand small, aside label { color: var(--muted); }
+
+aside select, input, select, textarea {
+  background: var(--sky-field);
+  color: var(--navy);
+  border-color: #769bb3;
+}
+
+nav button, .sidefoot button { color: var(--navy); }
+nav button:hover, .sidefoot button:hover { background: var(--sky-field); }
+nav button[aria-current="page"] { background: #d6effc; color: #075985; }
+
+.hero { background: linear-gradient(112deg, #0b2942, #075985); color: #fff; }
+.hero p { color: #e2f4ff; }
+.hero .button { background: #d8f2ff; color: var(--navy); }
+.hero .button:hover:not(:disabled) { background: #bae6fd; }
+
+.button { background: var(--teal); color: #fff; }
+.button:hover:not(:disabled) { background: #075985; }
+.secondary { background: var(--sky-field); color: #075985; border-color: var(--line); }
+.secondary:hover:not(:disabled) { background: #d6effc; }
+.pill:not(.status) { background: #dff3ff; color: #075985; }
+th { background: var(--sky-field); color: var(--navy); }
+
+button:focus-visible, a:focus-visible, input:focus-visible,
+select:focus-visible, textarea:focus-visible {
+  outline-color: var(--sky-accent);
+}

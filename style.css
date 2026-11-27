@@ -1,0 +1,38 @@
+:root{color-scheme:light;font-family:Inter,"Segoe UI",system-ui,sans-serif;color:#70D5F7;background:#70D5F7;font-synthesis:none;--navy:#ffffff;--teal:#131111;--line:#70D5F7;--muted:#506575}
+*{box-sizing:border-box}body{margin:0}button,input,select,textarea{font:inherit}button{cursor:pointer}a{color:var(--teal)}button:focus-visible,a:focus-visible,input:focus-visible,select:focus-visible,textarea:focus-visible{outline:3px solid #41ac97;outline-offset:3px}
+.shell{min-height:100vh;display:grid;grid-template-columns:244px minmax(0,1fr)}aside{display:flex;flex-direction:column;background:var(--navy);color:#f4fbff;padding:30px 20px;gap:32px}.brand{display:flex;align-items:center;gap:12px;font-weight:750;letter-spacing:-.025em}.brand small{display:block;color:#aabfc9;font-size:.8rem;font-weight:500;margin-top:3px;letter-spacing:0}.logo{color:#112d2b;background:#82dfc6;width:40px;height:40px;display:grid;place-items:center;border-radius:10px;font-size:1.45rem;font-weight:850}
+#profile:empty,#nav:empty{display:none}aside label{font-size:.82rem;color:#b6c9d2}aside select{width:100%;margin-top:7px;background:#20394a;color:white;border-color:#56707e}nav{display:grid;gap:8px}nav button,.sidefoot button{background:transparent;color:#d8e8ed;border:0;text-align:left;width:100%;font-weight:600}nav button[aria-current=page]{background:#294958;color:#a9f3dc}.sidefoot{margin-top:auto}
+header{height:69px;background:white;border-bottom:1px solid var(--line);padding:0 clamp(20px,4vw,58px);display:flex;align-items:center;justify-content:space-between;font-weight:650;gap:12px}.pill{display:inline-block;border-radius:999px;background:#e4f5ef;color:#075a4c;padding:5px 11px;font-size:.85rem;font-weight:700;white-space:nowrap}.content{max-width:1420px;margin:auto;padding:36px clamp(20px,4vw,58px) 50px}.hero{background:linear-gradient(112deg,#162f43,#164b55);color:white;border-radius:17px;padding:32px;margin-bottom:24px;display:flex;justify-content:space-between;align-items:center;gap:16px;flex-wrap:wrap}.hero p{color:#d4e5ec;margin:8px 0 0;max-width:58ch}.hero h1{margin:0;font-size:clamp(1.6rem,3vw,2.55rem);letter-spacing:-.045em}.hero .button{background:#a4ead6;color:#133b35}
+.cards{display:grid;grid-template-columns:repeat(auto-fit,minmax(145px,1fr));gap:14px;margin-bottom:22px}.card,.panel{background:white;border:1px solid var(--line);border-radius:14px;padding:20px}.card span{display:block;color:var(--muted);font-size:.95rem}.card strong{display:block;font-size:2rem;margin-top:6px;letter-spacing:-.05em}.panel h2{margin:0 0 16px;font-size:1.19rem}.panel+.panel{margin-top:20px}.panel p{color:var(--muted)}.scroll{overflow:auto}.panel-head{display:flex;justify-content:space-between;align-items:center;gap:12px;flex-wrap:wrap;margin-bottom:12px}.panel-head h2{margin:0}table{width:100%;border-collapse:collapse;text-align:left;font-size:.92rem}th,td{padding:13px 12px;border-bottom:1px solid var(--line);vertical-align:middle;overflow-wrap:anywhere}th{background:#f2f6f8;color:#3a5364;font-weight:700;white-space:nowrap}tbody tr:last-child td{border-bottom:0}.status{background:#eaf0f6;color:#344f66}.status[data-state="Pre Aprobada"],.status[data-state="Atendida"]{background:#ddf5e9;color:#09634e}.status[data-state="Rechazado"],.status[data-state="Rechazada"]{background:#fae8e7;color:#8c3832}.status[data-state="Pendiente"]{background:#fff1d2;color:#70501a}
+button,.button{padding:9px 13px;border-radius:8px;border:1px solid transparent;font-weight:660}.button{background:var(--teal);color:white}.secondary{background:#f0f7f6;color:#07594f;border-color:#cce2df}.actions{display:flex;gap:7px;flex-wrap:wrap}.actions button{white-space:nowrap}button:disabled{opacity:.55;cursor:wait}form{display:grid;gap:15px}label{display:grid;gap:6px;font-weight:650;font-size:.9rem}input,select,textarea{border:1px solid #aebfc9;border-radius:8px;padding:9px 11px;min-width:0;background:white;color:inherit}textarea{resize:vertical}.login{max-width:470px}.login .actions{margin-top:18px}dialog{width:min(94vw,480px);border:1px solid var(--line);border-radius:15px;padding:24px;color:#182435}dialog::backdrop{background:#112939aa}dialog h2{margin-top:0}#message{color:var(--teal);font-weight:630}#message.error,#dialog-error{color:#992f29}.chart{display:grid;gap:17px}.bar-row{display:grid;grid-template-columns:minmax(110px,155px) 1fr 42px;align-items:center;gap:12px}.bar-track{height:20px;background:#edf3f5;border-radius:5px;overflow:hidden}.bar{height:100%;background:#138675;border-radius:5px}.bar-row:nth-child(1) .bar{background:#547890}.bar-row:nth-child(3) .bar{background:#ad594e}
+@media(max-width:760px){.shell{grid-template-columns:1fr}aside{gap:14px;padding:15px 20px}nav{display:flex;flex-wrap:wrap}nav button,.sidefoot button{width:auto}header{height:50px}.content{padding-top:20px}.hero{padding:22px}.bar-row{grid-template-columns:104px 1fr 30px;gap:7px}th,td{padding:10px 8px}}
+
+.excel-grid{display:grid;grid-template-columns:repeat(auto-fit,minmax(185px,1fr));gap:14px;margin:16px 0}
+.excel-grid [hidden]{display:none}
+#excel-preview h2{margin:8px 0}
+#excel-preview .error{color:#992f29}
+#excel-form>button{justify-self:start}
+.excel-detail summary{cursor:pointer;font-weight:650}
+.excel-detail label{margin:12px 0;overflow-wrap:anywhere}
+#dialog-content{max-height:76vh;overflow:auto}
+
+.uppercase-input{text-transform:uppercase}
+.birth-fields{margin:0;min-width:0;border:1px solid var(--line);border-radius:8px}
+.birth-fields .excel-grid{grid-template-columns:repeat(3,minmax(0,1fr));margin:4px 0}
+.stage-tabs{margin:0 0 16px}
+.stage-tabs button[aria-pressed=true]{color:white;background:var(--teal)}
+.record-details{display:grid;grid-template-columns:minmax(115px,1fr) 2fr;gap:8px 16px;margin:0}
+.record-details dt{font-weight:650}
+.record-details dd{margin:0;overflow-wrap:anywhere}
+
+.credit-guide{display:block;margin:0;padding:14px 16px;background:#f0f7f6;border:1px solid #cce2df;border-radius:10px;color:#182435}
+.credit-guide h3,.credit-guide h4{margin:0 0 6px}
+.credit-guide p,.credit-guide ul{margin:6px 0 12px}
+.credit-guide ul{padding-left:22px}
+.credit-guide :last-child{margin-bottom:0}
+.credit-guide details{margin-top:12px}
+.credit-guide details label{margin-top:10px}
+.credit-guide details [hidden]{display:none}
+.credit-guide summary{cursor:pointer;font-weight:650}
+.credit-guide [hidden]{display:none}
+.credit-guide>label{margin-bottom:12px}
